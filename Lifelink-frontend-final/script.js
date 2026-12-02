@@ -1,5 +1,6 @@
 // LifeLink Frontend - comunicação com o backend local.
-const API_BASE_URL = 'http://localhost:3000';
+// LifeLink Frontend - comunicação com o backend online.
+const API_BASE_URL = 'https://lifelink-api-aec0.onrender.com';
 
 const authView = document.getElementById('authView');
 const dashboardView = document.getElementById('dashboardView');
